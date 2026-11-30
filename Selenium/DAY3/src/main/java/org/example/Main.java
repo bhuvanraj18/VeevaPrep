@@ -12,4 +12,4 @@ public class Main {
         driver.get("https://maya.adityauniversity.in/");
 
     }
-}
+} 
