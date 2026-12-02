@@ -1,7 +1,7 @@
 # Day 01 - Automation Testing Basics
 
 ## Manual Testing
-
+ 
 Today I learned about manual testing. Manual testing means testing an application step by step without using any tools. We check whether the actual result matches the expected result.
 
 ## Manual vs Automation Testing
