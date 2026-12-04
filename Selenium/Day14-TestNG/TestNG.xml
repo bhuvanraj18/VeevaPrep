@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/bhuva/IdeaProjects/VeevaPrep/Selenium/Day14-TestNG/testng.xml">
+        <classes>
+
+<!--        <class name="tests.Calculator">-->
+<!--           <methods>-->
+<!--               <include name="multiplication"/>-->
+<!--               <include name="addition"/>-->
+<!--               <include name="division"/>-->
+<!--           </methods>-->
+<!--        </class>-->
+
+<!--        <class name="newone.New">-->
+<!--            <methods>-->
+<!--                <include name="mani"/>-->
+<!--            </methods>-->
+<!--        </class>-->
+
+<!--            <class name="newone.SoftAssertTask3">-->
+<!--                <methods>-->
+<!--                    <include name="mani"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+
+            <class name="newone.NewTest">
+                <methods>
+                    <include name="TestMethod"/>
+                </methods>
+            </class>
+    </classes>
+    </test>
+</suite>
