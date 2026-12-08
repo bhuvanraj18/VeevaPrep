@@ -1,21 +1,24 @@
 package tests;
 
+import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
 public class Calculator {
-    int a = 20;
-    int b = 20;
     @Test
-    public void multiplication()
+    @Parameters({"a","b"})
+    public void multiplication(int a,int b)
     {
+
         System.out.println("Multiplication : " +  a*b);
     }
     @Test
-    public void addition(){
+    @Parameters({"a","b"})
+    public void addition(int a,int b){
         System.out.println("Addition : " + (a+b));
     }
     @Test
-    public void division()
+    @Parameters({"a","b"})
+    public void division(int a,int b)
     {
         if(b!=0){
             System.out.println("Division : "+ a/b);

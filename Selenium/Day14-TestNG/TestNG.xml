@@ -3,15 +3,17 @@
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true"
           name="C:/Users/bhuva/IdeaProjects/VeevaPrep/Selenium/Day14-TestNG/testng.xml">
-        <classes>
 
-<!--        <class name="tests.Calculator">-->
-<!--           <methods>-->
-<!--               <include name="multiplication"/>-->
-<!--               <include name="addition"/>-->
-<!--               <include name="division"/>-->
-<!--           </methods>-->
-<!--        </class>-->
+        <parameter name="a" value="10"></parameter>
+        <parameter name="b" value="20"></parameter>
+        <classes>
+        <class name="tests.Calculator">
+           <methods>
+               <include name="multiplication"/>
+               <include name="addition"/>
+               <include name="division"/>
+           </methods>
+        </class>
 
 <!--        <class name="newone.New">-->
 <!--            <methods>-->
@@ -25,11 +27,12 @@
 <!--                </methods>-->
 <!--            </class>-->
 
-            <class name="newone.NewTest">
-                <methods>
-                    <include name="TestMethod"/>
-                </methods>
-            </class>
+<!--            <class name="newone.NewTest">-->
+<!--                <methods>-->
+<!--                    <include name="TestMethod" />-->
+<!--                </methods>-->
+<!--            </class>-->
+
     </classes>
     </test>
 </suite>
