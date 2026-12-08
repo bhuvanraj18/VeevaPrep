@@ -1,6 +1,8 @@
-# Maven generated files
+# Java compiled files
+*.class
+out/
 target/
 
-# IntelliJ files
+# IntelliJ IDEA
 .idea/
 *.iml
