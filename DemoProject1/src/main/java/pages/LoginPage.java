@@ -34,18 +34,11 @@ public class LoginPage {
         driver.findElement(loginButton).click();
     }
 
-    public void login() {
-        enterUsername(ConfigReader.getProperties().getProperty("username"));
-        enterPassword(ConfigReader.getProperties().getProperty("password"));
+    public void login(String username, String password) {
+        enterUsername(username);
+        enterPassword(password);
         clickLoginButton();
     }
-
-    public void invalidLogin() {
-        enterUsername(ConfigReader.getProperties().getProperty("invalidUsername"));
-        enterPassword(ConfigReader.getProperties().getProperty("invalidPassword"));
-        clickLoginButton();
-    }
-
     public String getMessage() {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
