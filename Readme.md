@@ -1,253 +1,248 @@
 # VeevaPrep
 
-VeevaPrep is a Java and Selenium practice repository for learning software testing and test automation fundamentals through small, day-by-day examples.
+A Java automation practice repository covering Selenium WebDriver, TestNG, Cucumber, Page Object Model, data-driven testing, Maven, Apache POI, ExtentReports, Java fundamentals, and a static AWS EC2 demo site.
 
-## Topics Covered
+## Repository Overview
 
-### Java and Object-Oriented Programming
+| Area | Description |
+|---|---|
+| `Classes&Objects/` | Java classes, objects, collections, calculator methods, Scanner input, encapsulation, and a Singleton/connection pool example |
+| `Selenium/` | Day-based Selenium and TestNG exercises, from setup and locators through waits, alerts, frames, windows, POM, assertions, and grouping |
+| `DemoProject1/` | Maven TestNG login automation using Selenium, POM, a data provider, configuration, explicit waits, and an `ITestListener` |
+| `SauceProject500Cases/` | TestNG login automation framework using Excel data, configuration properties, Apache POI, WebDriverManager, ExtentReports, and TestNG listeners |
+| `Cucumber/` | Cucumber/JUnit BDD examples for browser navigation and nopCommerce login |
+| `AWS ubuntu/` | Static frontend demo prepared for deployment on an AWS EC2 Ubuntu instance |
 
-- Java basics and `main()` methods
-- Classes and objects
-- Methods and method parameters
-- Calculator operations using Java
-- Scanner input and `switch` statements
-- `ArrayList`
-- Collections
-- Encapsulation
-- Singleton design pattern
-- Double-checked locking and thread-safe instance creation
-- Database connection pool implementation concept
+## Technology Stack
 
-### Software Testing Fundamentals
-
-- Manual testing
-- Automation testing
-- Advantages and limitations of automation
-- Test scenario
-- Test case
-- High-level and low-level test cases
-- Test steps and expected results
-- Requirements for Java automation testing
-- Java JDK and IDE setup
-- Selenium automation use cases
-
-### Selenium WebDriver
-
-- Maven project setup
-- Selenium WebDriver architecture usage
-- Chrome, Firefox, and Edge browser setup
+- Java 17, 22, and 25 in separate modules
+- Selenium WebDriver
+- TestNG
+- Cucumber 7.20.1
+- JUnit 4
+- Maven
 - WebDriverManager
-- Opening URLs with `get()`
-- Maximizing browser windows
-- Clicking elements
-- Entering text with `sendKeys()`
-- Reading element attributes
-- Reading page titles and text
-- Scrolling with `JavascriptExecutor`
-- Closing tabs with `close()`
-- Closing the browser session with `quit()`
-- Handling `Thread.sleep()` as a fixed wait
-- Element highlighting using `JavascriptExecutor`
+- Apache POI
+- ExtentReports
+- IntelliJ IDEA
+- Google Chrome
 
-### Selenium Locators
-
-- `id`
-- `name`
-- `className`
-- `tagName`
-- `linkText`
-- `partialLinkText`
-- XPath
-- CSS selectors
-- Locator syntax: tag, attribute, and attribute value
-- Attribute-based CSS selectors
-- XPath attribute expressions
-- XPath text matching
-- XPath index matching
-- XPath `contains()` usage
-- Selecting elements with multiple matches
-
-### Web Elements and Advanced Interactions
-
-- Dropdown handling with Selenium `Select`
-- Selecting dropdown values by visible text
-- Selecting dropdown values by value
-- Selecting dropdown values by index
-- Mouse hover actions with `Actions`
-- JavaScript scrolling
-- Working with links and buttons
-- JavaScript alerts
-- Confirmation alerts
-- Prompt alerts
-- Accepting and dismissing alerts
-- Sending text to prompt alerts
-- Reading alert text
-- Frames and nested frames
-- Switching to a frame by name or context
-- Switching to a parent frame
-- Switching to the default page content
-- Multiple browser windows
-- `getWindowHandle()`
-- `getWindowHandles()`
-- Switching to a child window
-- Switching back to the parent window
-
-### Synchronization
-
-- Fixed wait: `Thread.sleep()`
-- Implicit wait
-- Explicit wait with `WebDriverWait`
-- Fluent wait
-- Custom polling intervals
-- Custom ignored exceptions
-- `ExpectedConditions`
-- Waiting for element visibility
-- Waiting for an element to be clickable
-- Waiting for login or page messages
-- Differences between Selenium wait types
-
-### Page Object Model
-
-- Page classes
-- Page locators
-- Reusable page methods
-- Login page actions
-- Navigation page actions
-- Assessment page actions
-- Test classes calling page methods
-- Selenium and JavaScript executor dependencies
-- Page Object Model with test scripts
-
-### TestNG
-
-- TestNG setup in Maven
-- `@Test`
-- `@BeforeSuite`
-- `@AfterSuite`
-- `@BeforeTest`
-- `@AfterTest`
-- `@BeforeClass`
-- `@AfterClass`
-- `@BeforeMethod`
-- `@AfterMethod`
-- Test method execution
-- Calculator test cases
-- Arithmetic operations in tests
-- TestNG parameters
-- `@Parameters`
-- Parameters in `testng.xml`
-- Method inclusion in a Test suite
-- Grouping practice structure
-- Hard assert
-- `Assert`
-- Soft assert
-- `SoftAssert`
-- `assertEquals`
-- `assertAll`
-- Multiple validation of title, password, and messages
-- `@DataProvider`
-- Data-driven login tests
-- Valid and invalid login data
-- Blank login data
-
-### TestNG Framework Support
-
-- Test suite configuration in XML
-- Test listeners
-- `ITestListener`
-- Test start notifications
-- Test pass notifications
-- Test failure notifications
-- Test skipped notifications
-- Browser setup and teardown in `BaseClass`
-- `@BeforeMethod` browser setup
-- `@AfterMethod` browser teardown
-- Shared WebDriver lifecycle
-
-### Configuration and Maven
-
-- Maven `pom.xml`
-- Project dependencies
-- Selenium API dependencies
-- Selenium browser driver dependencies
-- Selenium support dependency
-- TestNG dependencies
-- WebDriverManager dependency
-- Java compiler configuration
-- Java 22 source and target configuration
-- UTF-8 project encoding
-- External configuration with `config.properties`
-- Reading configuration using `ConfigReader`
-- Login URL configuration
-
-## Revision by Day
-
-| Revision area | Folder or file | Topics practiced |
-|---|---|---|
-| Day 1 | `Selenium/DAY1/Readme.md` | Testing basics, manual testing, automation testing, test scenarios, test cases, JDK and IDE setup |
-| Day 2 | `Selenium/DAY2/App.java` | Java `main()` method and basic program execution |
-| Day 3 | `Selenium/DAY3/` | Selenium WebDriver setup and opening a website in Chrome |
-| Day 4 | `Selenium/DAY4/` | WebDriverManager, navigation, element clicks, text input, JavaScript scrolling, fixed waits, and browser quit |
-| Day 5 | `Selenium/DAY5/MultiBrowser.java` | Chrome, Firefox, and Edge automation |
-| Day 6 | `Selenium/DAY6/Readme.md` | Locator syntax, eight Selenium locators, CSS selectors, simple and attribute selectors |
-| Day 7 | `Selenium/DAY7/XPathCssDemo.java` | Attribute CSS selectors, XPath attributes, XPath text matching, and XPath indexes |
-| Day 8 | `Selenium/DAY8/app(locaters).java` | All locator types and JavaScript-based element highlighting |
-| Day 9 | `Selenium/DAY9/` | Dropdown handling, implicit wait, explicit wait, fluent wait, and wait differences |
-| Day 10-11 | `Selenium/Day10,11/` | JavaScript alerts, confirmation and prompt alerts, frames, nested frames, parent and default frame switching, and window handling |
-| Day 12 | `Selenium/Day12/` | Mouse hover with Selenium `Actions` |
-| Day 13 | `Selenium/Day13/` | Page Object Model, login page, navigation page, assessment page, and reusable test scripts |
-| Day 14 | `Selenium/Day14-TestNG/` | TestNG annotations, suite lifecycle, parameters, hard assertions, soft assertions, method inclusion, and TestNG XML |
-| Day 15 | `Selenium/Day15-Grouping/` | TestNG grouping and suite organization practice |
-| Java revision | `Classes&Objects/` | Java classes, objects, Scanner input, switch statements, collections, methods, and Singleton pattern |
-| Framework demo | `DemoProject1/` | Maven, POM, TestNG base class, data providers, data-driven tests, configuration reader, explicit wait, assertions, and test listener |
+Exact dependency versions vary by module and are defined in each Maven `pom.xml`.
 
 ## Project Structure
 
 ```text
 VeevaPrep/
-|-- Classes&Objects/
-|   |-- Calculator.java
-|   `-- SingleTon/
-|-- Selenium/
-|   |-- DAY1/
-|   |-- DAY2/
-|   |-- DAY3/
-|   |-- DAY4/
-|   |-- DAY5/
-|   |-- DAY6/
-|   |-- DAY7/
-|   |-- DAY8/
-|   |-- DAY9/
-|   |-- Day10,11/
-|   |-- Day12/
-|   |-- Day13/
-|   |-- Day14-TestNG/
-|   `-- Day15-Grouping/
-`-- DemoProject1/
-    |-- pom.xml
-    |-- testng.xml
-    `-- src/
-        |-- main/
-        `-- test/
+├── Classes&Objects/
+│   ├── Calculator.java
+│   └── SingleTon/
+├── Selenium/
+│   ├── DAY1/ through DAY9/
+│   ├── Day10,11/
+│   ├── Day12/
+│   ├── Day13/
+│   ├── Day14-TestNG/
+│   └── Day15-Grouping/
+├── DemoProject1/
+│   ├── pom.xml
+│   ├── testng.xml
+│   └── src/
+├── SauceProject500Cases/
+│   ├── pom.xml
+│   ├── testng.xml
+│   ├── reports/
+│   └── src/
+├── Cucumber/
+│   ├── Cucumber-Day1/
+│   └── Cucumber_Login/
+└── AWS ubuntu/
+    ├── index.html
+    ├── css/
+    ├── js/
+    ├── img/
+    └── webfonts/
 ```
 
-## Technology Stack
+## Java and Object-Oriented Programming
+
+`Classes&Objects/` contains standalone Java examples:
+
+- `main()` methods and program entry points
+- Calculator operations
+- Classes and objects
+- Methods and parameters
+- `ArrayList` and collections
+- `Scanner` input
+- `switch` statements
+- Encapsulation
+- Singleton pattern
+- Double-checked locking
+- Thread-safe instance creation
+- A database connection pool model
+
+## Selenium Revision Schedule
+
+| Folder | Practiced concepts |
+|---|---|
+| `Selenium/DAY1/` | Manual testing, automation testing, test scenarios and cases, JDK, IDE setup |
+| `Selenium/DAY2/` | Java `main()` method |
+| `Selenium/DAY3/` | Maven and Selenium WebDriver setup |
+| `Selenium/DAY4/` | Navigation, clicks, `sendKeys()`, scrolling, fixed waits, and browser cleanup |
+| `Selenium/DAY5/` | Chrome, Firefox, and Edge setup |
+| `Selenium/DAY6/` | Eight locator types and CSS selectors |
+| `Selenium/DAY7/` | XPath attributes, text, indexes, and `contains()` |
+| `Selenium/DAY8/` | Locator practice and JavaScript element highlighting |
+| `Selenium/DAY9/` | Dropdowns, implicit wait, explicit wait, fluent wait, polling, and wait differences |
+| `Selenium/Day10,11/` | Alerts, prompts, frames, nested frames, window handles, and window switching |
+| `Selenium/Day12/` | Mouse hover with `Actions` |
+| `Selenium/Day13/` | Page Object Model with login, navigation, and assessment pages |
+| `Selenium/Day14-TestNG/` | TestNG lifecycle annotations, parameters, assertions, soft assertions, and suite XML |
+| `Selenium/Day15-Grouping/` | TestNG grouping and suite organization |
+
+## Selenium and Testing Concepts
+
+The repository includes examples for:
+
+- Browser setup and WebDriverManager
+- `get()`, `navigate()`, `maximize()`, `close()`, and `quit()`
+- Locators: `id`, `name`, `className`, `tagName`, link text, partial link text, XPath, and CSS
+- Dropdowns with `Select`
+- Mouse hover with `Actions`
+- JavaScript scrolling and element highlighting
+- Alerts and prompts
+- Frames and nested frames
+- Browser tabs and window handles
+- `Thread.sleep()`, implicit waits, explicit waits, fluent waits, and `ExpectedConditions`
+- Page Object Model
+- TestNG annotations and suite lifecycle
+- Hard and soft assertions
+- Test groups and parameterized tests
+- `@DataProvider`
+- Test listeners
+- Browser setup and teardown
+- External configuration and Excel test data
+
+## Maven Modules
+
+### DemoProject1
+
+`DemoProject1` demonstrates a compact Selenium/TestNG framework.
 
 - Java 22
-- Selenium WebDriver 4.52.0
+- Selenium 4.52.0
 - TestNG 7.11.0
-- Maven
 - WebDriverManager 5.9.2
-- IntelliJ IDEA
+- `BaseClass` manages Chrome setup and teardown
+- `LoginPage` implements the Page Object Model
+- `LoginTest` uses a data provider for valid, invalid, and blank credentials
+- `TestListener` handles TestNG test events
+- `config.properties` stores the login URL
+
+Run it from the repository:
+
+```powershell
+cd DemoProject1
+mvn test
+```
+
+Run the suite XML explicitly:
+
+```powershell
+mvn test -DsuiteXmlFile=testng.xml
+```
+
+### SauceProject500Cases
+
+`SauceProject500Cases` demonstrates a larger data-driven login test framework.
+
+- Java 22
+- Selenium 4.27.0
+- TestNG 7.11.0
+- WebDriverManager 5.9.2
+- Apache POI 5.4.1
+- ExtentReports 5.1.2
+- Chrome driver factory and configuration reader
+- Reusable waits and page classes
+- Excel workbook: `src/test/resources/testdata/LoginTestData.xlsx`
+- Test suite: `testng.xml`
+- Login report: `reports/LoginReport.html`
+
+Run it from the repository:
+
+```powershell
+cd SauceProject500Cases
+mvn test
+```
+
+Test data is read from the `LoginData` worksheet. Placeholder values can be resolved by `TestDataResolver` using values in `config.properties`.
+
+### Cucumber
+
+#### Cucumber-Day1
+
+A browser behavior example using Cucumber, JUnit, Selenium, and Cucumber hooks.
+
+- Java 17
+- Selenium 4.54.0
+- Cucumber 7.20.1
+- JUnit 4.13.2
+- ExtentReports 5.1.2
+- Feature file: `src/test/resources/feature/login.feature`
+- Runner: `src/test/java/runners/TestRunner.java`
+
+The runner is configured with `dryRun = true` and a Windows absolute feature path. Replace the path with a portable relative path before use on another machine.
+
+Run it with:
+
+```powershell
+cd Cucumber\Cucumber-Day1
+mvn test
+```
+
+#### Cucumber_Login
+
+A nopCommerce login example implemented with Cucumber, JUnit, Selenium, and a page object.
+
+- Java 25
+- Selenium 4.54.0
+- Cucumber 7.20.1
+- JUnit 4.13.2
+- Feature file: `src/test/resources/features/login.feature`
+- Page object: `src/test/java/pageObject/LoginPage.java`
+- Steps: `src/test/java/stepDefinitions/Steps.java`
+
+Run it with:
+
+```powershell
+cd Cucumber\Cucumber_Login
+mvn test
+```
+
+## Static AWS Demo
+
+`AWS ubuntu/` contains a static restaurant website with HTML, CSS, JavaScript, images, and web fonts. The existing local README describes it as a demo deployed on an AWS EC2 Ubuntu instance.
+
+Preview it locally using a static server or open `index.html` in a browser.
+
+Example with Python:
+
+```powershell
+cd "AWS ubuntu"
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
 
 ## Prerequisites
 
-- JDK 22
-- Maven
-- Chrome, Edge, or Firefox
+- JDK 17, 22, or 25, depending on the module
+- Apache Maven
+- Google Chrome
+- Microsoft Edge or Firefox for applicable Selenium examples
 - IntelliJ IDEA or another Java IDE
+- Internet access for Maven dependencies and browser-based test sites
 
-Verify the Java and Maven installations:
+Verify local tools:
 
 ```powershell
 java -version
@@ -264,40 +259,38 @@ git clone https://github.com/bhuvanraj18/VeevaPrep.git
 cd VeevaPrep
 ```
 
-Open the repository in IntelliJ IDEA as a Java project or open individual Maven modules such as `DemoProject1`.
+Open the repository in IntelliJ IDEA, or open an individual Maven module as a separate project.
 
-## Running the Demo Project
+## Running Standalone Selenium Examples
 
-The main Maven demo is in `DemoProject1`. It tests the login page at `https://the-internet.herokuapp.com/login` using Selenium, TestNG, the Page Object Model, a data provider, and a TestNG listener.
+Classes in `Selenium/DAY2/` through `Selenium/Day15-Grouping/` may be standalone Java programs or IDE TestNG examples rather than a single root Maven project.
 
-```powershell
-cd DemoProject1
-mvn test
-```
+- Locate the Java class containing `main()` or `@Test`
+- Use the module's `pom.xml` when Maven dependencies are provided
+- Run standalone programs from IntelliJ IDEA
+- Run Maven modules with `mvn test` from their directory
+- Run TestNG suite XML files through IntelliJ or Maven TestNG configuration
 
-To run the suite with the project TestNG configuration:
+## Generated and IDE Files
 
-```powershell
-mvn test -DsuiteXmlFile=testng.xml
-```
+The repository ignores compiled Java output and IDE metadata:
 
-The configuration includes valid, invalid, and empty login scenarios.
+- `*.class`
+- `out/`
+- `target/`
+- `.idea/`
+- `*.iml`
 
-## Running Other Examples
-
-Each exercise is independent and may not have the same Maven setup. Open the relevant day or module in an IDE and run its Java `main` method or TestNG test.
-
-- Run Selenium standalone examples from their Java classes.
-- Run Maven examples with `mvn test` from the module directory.
-- Run TestNG suites by locating the module's XML configuration, if one is provided.
+Generated `target/` and `out/` folders should not be treated as source code.
 
 ## Learning Notes
 
-Day-specific notes are available in several directories:
+Additional notes are stored in:
 
 - `Selenium/DAY1/Readme.md`
 - `Selenium/DAY6/Readme.md`
 - `Selenium/DAY9/WaitDifference.md`
+- `AWS ubuntu/Readme.md`
 
 ## Author
 

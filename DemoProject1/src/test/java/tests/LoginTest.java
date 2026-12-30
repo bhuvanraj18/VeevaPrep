@@ -7,6 +7,7 @@ import org.testng.annotations.Test;
 import pages.LoginPage;
 
 public class LoginTest extends BaseClass {
+
     @DataProvider(name="loginData")
     public Object[][] getLoginData(){
         return new Object[][] {
@@ -15,6 +16,7 @@ public class LoginTest extends BaseClass {
                 {" "," ",false}
         };
     }
+
     @Test(dataProvider = "loginData")
     public void loginTest(String username, String password, boolean success){
     LoginPage loginPage = new LoginPage(driver);
